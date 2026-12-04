@@ -6,9 +6,9 @@ evaluation. The other three run SAM 2.1 small in Python on your own computer, wi
 
 | Episode | Notebook | Video |
 |---|---|---|
-| 1. How SAM learns: data, training and evaluation | [`01_training_and_evaluation.ipynb`](notebooks/01_training_and_evaluation.ipynb) | [watch](https://youtu.be/BdB_Xd_z2FA) |
-| 2. Select an object in Python and save a transparent PNG | [`02_select_an_object.ipynb`](notebooks/02_select_an_object.ipynb) | [watch](https://youtu.be/YcgNxrSVvZA) |
-| 3. Choose and refine a selection: candidates, points and a box | [`03_refine_a_selection.ipynb`](notebooks/03_refine_a_selection.ipynb) | to follow |
+| 1. How SAM learns: data, training and evaluation | [`01_training_and_evaluation.ipynb`](notebooks/01_training_and_evaluation.ipynb) | [watch](https://youtu.be/HSagoLKYmxk) |
+| 2. Select an object in Python and save a transparent PNG | [`02_select_an_object.ipynb`](notebooks/02_select_an_object.ipynb) | [watch](https://youtu.be/TWJ5VrsrbfE) |
+| 3. Choose and refine a selection: candidates, points and a box | [`03_refine_a_selection.ipynb`](notebooks/03_refine_a_selection.ipynb) | [watch](https://youtu.be/FfP4NEVkDz8) |
 | 4. Inside SAM and SAM 2: from pixels to masks | [`04_from_pixels_to_masks.ipynb`](notebooks/04_from_pixels_to_masks.ipynb) | to follow |
 
 **To follow an episode:** download this folder (the green *Code* button at the top of the repository, then
