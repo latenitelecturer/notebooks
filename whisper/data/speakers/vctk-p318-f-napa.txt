@@ -1,0 +1,3 @@
+VCTK speaker p318: F, age 32, accent American, region Napa.
+Source: CSTR VCTK Corpus (version 0.92), University of Edinburgh, CC BY 4.0, via Hugging Face sanchit-gandhi/vctk.
+Sentences: Please call Stella. / Ask her to bring these things with her from the store. / She can scoop these things into three red bags, and we can go meet her Wednesday at the train station. / When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. / The rainbow is a division of white light into many beautiful colors.
