@@ -4,14 +4,14 @@ The notebooks and data for the LateNiteLecturer series of the same name: four pa
 2022), the model that turns speech into text. The first part covers what a recording is, how it becomes a log-mel
 spectrogram, and how the model was trained. The other three run Whisper in Python on your own computer, with no GPU
 and no paid service: one recording to text step by step, measuring a transcript with the word error rate, and long
-recordings with timestamps.
+recordings with timestamps. The videos are in [one playlist](https://www.youtube.com/playlist?list=PLRS1T3U2Abzw).
 
 | Part | Notebook | Video |
 |---|---|---|
-| 1. How Whisper was trained | [`01_how_whisper_was_trained.ipynb`](notebooks/01_how_whisper_was_trained.ipynb) | to follow |
-| 2. One recording to text | [`02_one_recording_to_text.ipynb`](notebooks/02_one_recording_to_text.ipynb) | to follow |
-| 3. Measuring a transcript | [`03_measuring_a_transcript.ipynb`](notebooks/03_measuring_a_transcript.ipynb) | to follow |
-| 4. Long recordings, timestamps and limits | [`04_long_recordings_timestamps_and_limits.ipynb`](notebooks/04_long_recordings_timestamps_and_limits.ipynb) | to follow |
+| 1. How Whisper was trained | [`01_how_whisper_was_trained.ipynb`](notebooks/01_how_whisper_was_trained.ipynb) | [watch](https://youtu.be/EdCiSNKHm7A) |
+| 2. One recording to text | [`02_one_recording_to_text.ipynb`](notebooks/02_one_recording_to_text.ipynb) | [watch](https://youtu.be/eeiBSZnoeQs) |
+| 3. Measuring a transcript | [`03_measuring_a_transcript.ipynb`](notebooks/03_measuring_a_transcript.ipynb) | [watch](https://youtu.be/h1K0ZYUYs4M) |
+| 4. Long recordings, timestamps and limits | [`04_long_recordings_timestamps_and_limits.ipynb`](notebooks/04_long_recordings_timestamps_and_limits.ipynb) | [watch](https://youtu.be/Wh7ANlHYw8s) |
 
 **To follow a part:** download this repository (the green *Code* button at the top, then *Download ZIP*), open the
 `whisper` folder in VS Code and follow [SETUP.md](SETUP.md) once. Then open the part's notebook and run its cells in
