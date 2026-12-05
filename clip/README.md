@@ -8,9 +8,9 @@ service. The videos are in [one playlist](https://www.youtube.com/playlist?list=
 | Part | Notebook | Video |
 |---|---|---|
 | 1. How CLIP was trained | [`01_how_clip_was_trained.ipynb`](notebooks/01_how_clip_was_trained.ipynb) | [watch](https://youtu.be/67oH20jBc9s) |
-| 2. One image, several descriptions | [`02_one_image_several_descriptions.ipynb`](notebooks/02_one_image_several_descriptions.ipynb) | to follow |
-| 3. Classification with no training | [`03_classification_with_no_training.ipynb`](notebooks/03_classification_with_no_training.ipynb) | to follow |
-| 4. Searching images with text | [`04_searching_images_with_text.ipynb`](notebooks/04_searching_images_with_text.ipynb) | to follow |
+| 2. One image, several descriptions | [`02_one_image_several_descriptions.ipynb`](notebooks/02_one_image_several_descriptions.ipynb) | [watch](https://youtu.be/JrPsnOOExWM) |
+| 3. Classification with no training | [`03_classification_with_no_training.ipynb`](notebooks/03_classification_with_no_training.ipynb) | [watch](https://youtu.be/FF1Li5MCFUY) |
+| 4. Searching images with text | [`04_searching_images_with_text.ipynb`](notebooks/04_searching_images_with_text.ipynb) | [watch](https://youtu.be/f7ndVlX6a5c) |
 
 **To follow a part:** download this repository (the green *Code* button at the top, then *Download ZIP*), open the
 `clip` folder in VS Code and follow [SETUP.md](SETUP.md) once. Then open the part's notebook and run its cells in
