@@ -8,10 +8,10 @@ recordings with timestamps. The videos are in [one playlist](https://www.youtube
 
 | Part | Notebook | Video |
 |---|---|---|
-| 1. How Whisper was trained | [`01_how_whisper_was_trained.ipynb`](notebooks/01_how_whisper_was_trained.ipynb) | [watch](https://youtu.be/EdCiSNKHm7A) |
-| 2. One recording to text | [`02_one_recording_to_text.ipynb`](notebooks/02_one_recording_to_text.ipynb) | [watch](https://youtu.be/eeiBSZnoeQs) |
-| 3. Measuring a transcript | [`03_measuring_a_transcript.ipynb`](notebooks/03_measuring_a_transcript.ipynb) | [watch](https://youtu.be/h1K0ZYUYs4M) |
-| 4. Long recordings, timestamps and limits | [`04_long_recordings_timestamps_and_limits.ipynb`](notebooks/04_long_recordings_timestamps_and_limits.ipynb) | [watch](https://youtu.be/Wh7ANlHYw8s) |
+| 1. How Whisper was trained | [`01_how_whisper_was_trained.ipynb`](notebooks/01_how_whisper_was_trained.ipynb) | [watch](https://youtu.be/KDHiaa073O8) |
+| 2. One recording to text | [`02_one_recording_to_text.ipynb`](notebooks/02_one_recording_to_text.ipynb) | [watch](https://youtu.be/brk4Bc2i5Mg) |
+| 3. Measuring a transcript | [`03_measuring_a_transcript.ipynb`](notebooks/03_measuring_a_transcript.ipynb) | [watch](https://youtu.be/fV9W6Q32i_o) |
+| 4. Long recordings, timestamps and limits | [`04_long_recordings_timestamps_and_limits.ipynb`](notebooks/04_long_recordings_timestamps_and_limits.ipynb) | [watch](https://youtu.be/mugc5sbK7HA) |
 
 **To follow a part:** download this repository (the green *Code* button at the top, then *Download ZIP*), open the
 `whisper` folder in VS Code and follow [SETUP.md](SETUP.md) once. Then open the part's notebook and run its cells in

@@ -6,10 +6,10 @@ evaluation. The other three run SAM 2.1 small in Python on your own computer, wi
 
 | Episode | Notebook | Video |
 |---|---|---|
-| 1. How SAM learns: data, training and evaluation | [`01_training_and_evaluation.ipynb`](notebooks/01_training_and_evaluation.ipynb) | [watch](https://youtu.be/HSagoLKYmxk) |
-| 2. Select an object in Python and save a transparent PNG | [`02_select_an_object.ipynb`](notebooks/02_select_an_object.ipynb) | [watch](https://youtu.be/TWJ5VrsrbfE) |
-| 3. Choose and refine a selection: candidates, points and a box | [`03_refine_a_selection.ipynb`](notebooks/03_refine_a_selection.ipynb) | [watch](https://youtu.be/8EMUnQYo5BU) |
-| 4. Inside SAM and SAM 2: from pixels to masks | [`04_from_pixels_to_masks.ipynb`](notebooks/04_from_pixels_to_masks.ipynb) | [watch](https://youtu.be/1RUYSLP3nMc) |
+| 1. How SAM learns: data, training and evaluation | [`01_training_and_evaluation.ipynb`](notebooks/01_training_and_evaluation.ipynb) | [watch](https://youtu.be/uEob_DyQ08k) |
+| 2. Select an object in Python and save a transparent PNG | [`02_select_an_object.ipynb`](notebooks/02_select_an_object.ipynb) | [watch](https://youtu.be/eheEkIlVCq8) |
+| 3. Choose and refine a selection: candidates, points and a box | [`03_refine_a_selection.ipynb`](notebooks/03_refine_a_selection.ipynb) | [watch](https://youtu.be/_Gy4GVlrQBc) |
+| 4. Inside SAM and SAM 2: from pixels to masks | [`04_from_pixels_to_masks.ipynb`](notebooks/04_from_pixels_to_masks.ipynb) | [watch](https://youtu.be/4lJauHx2oGs) |
 
 **To follow an episode:** download this folder (the green *Code* button at the top of the repository, then
 *Download ZIP*), open the `segment-anything` folder in VS Code and follow [SETUP.md](SETUP.md) once. Then open the
